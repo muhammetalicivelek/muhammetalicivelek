@@ -2,8 +2,8 @@
 
 Karadeniz Teknik Üniversitesi **Bilgisayar Mühendisliği** 4. sınıf öğrencisiyim. İnsansız hava ve deniz araçları için **otonom görev mimarileri**, **gömülü/cihaz içi yapay zekâ**, **düşük seviye bilgisayarlı görü** ve **ağ/mobil sistemler** üzerine çalışıyorum.
 
-- **Araştırma:** TÜBİTAK 2209-A Proje Yürütücüsü — *Merkeziyetsiz Sürü İHA Arama-Kurtarma ve YKİ (`ROS 2 Jazzy`, `PX4`, `YOLOv8`)*
-- **Liderlik:** 2026 TEKNOFEST İDA Finalisti — *Creatiny İnsansız Deniz Aracı Takımı Yazılım Birim Sorumlusu (`ROS 2 Humble`, `Jetson Orin Nano`, `TensorRT`, `ZED 2i`)*
+- **Araştırma:** TÜBİTAK 2209-A Proje Yürütücüsü — *Merkeziyetsiz Sürü İHA Arama-Kurtarma ve YKİ *
+- **Liderlik:** 2026 TEKNOFEST İDA Finalisti — *Creatiny İnsansız Deniz Aracı Takımı Yazılım Birim Sorumlusu*
 - **Portfolyo & Projeler:** [muhammetalicivelek.github.io](https://muhammetalicivelek.github.io)
 
 ---
