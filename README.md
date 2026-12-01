@@ -17,4 +17,4 @@ Karadeniz Teknik Üniversitesi **Bilgisayar Mühendisliği** 4. sınıf öğrenc
 
 ---
 
-📫 **İletişim:** [muhammetalicivelek61@gmail.com](mailto:muhammetalicivelek61@gmail.com) · [LinkedIn](https://www.linkedin.com/in/muhammet-ali-civelek-590111343) · [Portfolyo Web Sitesi](https://muhammetalicivelek.github.io)
+📫 **İletişim:** [muhammetalicivelek61@gmail.com](mailto:muhammetalicivelek61@gmail.com) · [LinkedIn](https://www.linkedin.com/in/muhammet-ali-civelek) · [Portfolyo Web Sitesi](https://muhammetalicivelek.github.io)
