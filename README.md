@@ -10,7 +10,7 @@ Karadeniz Teknik Üniversitesi **Bilgisayar Mühendisliği** 4. sınıf öğrenc
 
 #### Teknoloji Yığını
 
-- **Diller:** `C` · `C++17` · `Python` · `Kotlin` · `JavaScript` · `SQL`
+- **Diller:** `C` · `C++17` · `Python` · `Kotlin` · `x86-64 Assembly` · `JavaScript` · `SQL`
 - **Robotik & Gömülü:** `ROS 2 (Humble, Jazzy)` · `PX4` · `ArduPilot` · `Gazebo (VRX, Harmonic)` · `Jetson Orin Nano` · `Raspberry Pi 5` · `Cube Orange` · `ZED 2i`
 - **Bilgisayarlı Görü & Edge AI:** `TensorRT (FP16/INT8)` · `ONNX Runtime` · `YOLO` · `OpenCV` · `PyTorch` · `SVD & Stereo 3D`
 - **Ağ & Mobil:** `TCP/UDP Sockets` · `DNS` · `Micro-XRCE-DDS` · `LoRa UART` · `Jetpack Compose` · `React Native`
