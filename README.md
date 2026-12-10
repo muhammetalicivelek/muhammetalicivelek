@@ -1,19 +1,19 @@
 ### Merhaba, ben Muhammet Ali Civelek
 
-Karadeniz Teknik Üniversitesi **Bilgisayar Mühendisliği** 4. sınıf öğrencisiyim. İnsansız hava ve deniz araçları için **otonom görev mimarileri**, **gömülü/cihaz içi yapay zekâ**, **düşük seviye bilgisayarlı görü** ve **ağ/mobil sistemler** üzerine çalışıyorum.
+Karadeniz Teknik Üniversitesi **Bilgisayar Mühendisliği** 4. sınıf öğrencisiyim. **Yapay zekâ**, **görüntü işleme**, **otonom araç simülasyonları** ve **bilgisayar ağları** üzerine projeler geliştiriyorum.
 
 - **Bitirme Projesi:** *Afet Arama-Kurtarma İçin Otonom İHA Simülasyonu ve Kamera Geometrisiyle Konumlandırma*
-- **Liderlik:** 2026 TEKNOFEST İDA Finalisti — *Creatiny İnsansız Deniz Aracı Takımı Yazılım Birim Sorumlusu*
-- **Portfolyo & Projeler:** [muhammetalicivelek.github.io](https://muhammetalicivelek.github.io)
+- **Takım Deneyimi:** 2026 TEKNOFEST İDA Finalisti — *Creatiny İnsansız Deniz Aracı Takımı Yazılım Birim Sorumlusu*
+- **Portfolyo & Tüm Projeler:** [muhammetalicivelek.github.io](https://muhammetalicivelek.github.io)
 
 ---
 
-#### Teknoloji Yığını
+#### Teknolojiler
 
-- **Diller:** `C` · `C++17` · `Python` · `Kotlin` · `x86-64 Assembly` · `JavaScript` · `SQL`
-- **Robotik & Gömülü:** `ROS 2 (Humble, Jazzy)` · `PX4` · `ArduPilot` · `Gazebo (VRX, Harmonic)` · `Jetson Orin Nano` · `Raspberry Pi 5` · `Cube Orange` · `ZED 2i`
-- **Bilgisayarlı Görü & Edge AI:** `TensorRT (FP16/INT8)` · `ONNX Runtime` · `YOLO` · `OpenCV` · `PyTorch` · `SVD & Stereo 3D`
-- **Ağ & Mobil:** `TCP/UDP Sockets` · `DNS` · `Micro-XRCE-DDS` · `LoRa UART` · `Jetpack Compose` · `React Native`
+- **Diller:** `C` · `C++` · `Python` · `Kotlin` · `SQL` · `x86-64 Assembly`
+- **Yapay Zekâ & Görüntü İşleme:** `PyTorch` · `YOLO` · `TensorRT` · `ONNX Runtime` · `OpenCV`
+- **Simülasyon & Robotik:** `ROS 2` · `Gazebo` · `PX4` · `ArduPilot` · `Jetson Orin Nano` · `ZED 2i` · `Raspberry Pi 5`
+- **Ağ & Uygulama:** `TCP/UDP Soket` · `DDS` · `DNS` · `SMTP/POP3/IMAP` · `LoRa` · `Jetpack Compose` · `Linux`
 
 ---
 
