@@ -2,7 +2,6 @@
 
 Karadeniz Teknik Üniversitesi **Bilgisayar Mühendisliği** 4. sınıf öğrencisiyim. **Yapay zekâ**, **görüntü işleme**, **otonom araç & ağ simülasyonları** ve **bilgisayar ağları** üzerine projeler geliştiriyorum.
 
-- **Bitirme Projesi:** *Afet Arama-Kurtarma İçin Otonom İHA Simülasyonu ve Kamera Geometrisiyle Konumlandırma*
 - **Takım Deneyimi:** 2026 TEKNOFEST İDA Finalisti — *Creatiny İnsansız Deniz Aracı Takımı Yazılım Birim Sorumlusu*
 - **Portfolyo & Tüm Projeler:** [muhammetalicivelek.github.io](https://muhammetalicivelek.github.io)
 
